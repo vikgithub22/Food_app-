@@ -1,0 +1,90 @@
+// dummy data for Resturant Model 
+[
+  {
+    "title": "Pizza Palace",
+    "imageUrl": "https://example.com/images/pizza-palace.jpg",
+    "foods": ["Pepperoni Pizza", "Cheese Pizza", "Garlic Bread"],
+    "time": "30-40 min",
+    "pickup": true,
+    "delivery": true,
+    "isOpen": true,
+    "logoUrl": "https://example.com/logos/pizza-palace.png",
+    "rating": 4.5,
+    "ratingCount": 120,
+    "code": "PP001",
+    "coords": {
+      "id": "loc_1",
+      "latitude": 40.7128,
+      "latitudeDelta": 0.01,
+      "longitude": -74.006,
+      "longitudeDelta": 0.01,
+      "address": "123 Main Street, New York, NY",
+      "title": "Pizza Palace NYC"
+    }
+  },
+  {
+    "title": "Burger Hub",
+    "imageUrl": "https://example.com/images/burger-hub.jpg",
+    "foods": ["Cheese Burger", "Chicken Burger", "French Fries"],
+    "time": "20-30 min",
+    "pickup": true,
+    "delivery": false,
+    "isOpen": true,
+    "logoUrl": "https://example.com/logos/burger-hub.png",
+    "rating": 4.2,
+    "ratingCount": 85,
+    "code": "BH002",
+    "coords": {
+      "id": "loc_2",
+      "latitude": 34.0522,
+      "latitudeDelta": 0.02,
+      "longitude": -118.2437,
+      "longitudeDelta": 0.02,
+      "address": "456 Sunset Blvd, Los Angeles, CA",
+      "title": "Burger Hub LA"
+    }
+  },
+  {
+    "title": "Sushi World",
+    "imageUrl": "https://example.com/images/sushi-world.jpg",
+    "foods": ["California Roll", "Salmon Nigiri", "Tempura"],
+    "time": "40-50 min",
+    "pickup": false,
+    "delivery": true,
+    "isOpen": false,
+    "logoUrl": "https://example.com/logos/sushi-world.png",
+    "rating": 4.8,
+    "ratingCount": 200,
+    "code": "SW003",
+    "coords": {
+      "id": "loc_3",
+      "latitude": 35.6895,
+      "latitudeDelta": 0.015,
+      "longitude": 139.6917,
+      "longitudeDelta": 0.015,
+      "address": "789 Shibuya, Tokyo",
+      "title": "Sushi World Tokyo"
+    }
+  }
+]
+// dummmy data for category Model
+[
+  {
+    "title": "Electronics",
+    "imageUrl": "https://example.com/images/electronics.jpg"
+  },
+  {
+    "title": "Fashion",
+    "imageUrl": "https://example.com/images/fashion.jpg"
+  },
+  {
+    "title": "Home & Kitchen"
+  },
+  {
+    "title": "Books",
+    "imageUrl": "https://example.com/images/books.jpg"
+  },
+  {
+    "title": "Sports & Fitness"
+  }
+]
