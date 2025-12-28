@@ -88,3 +88,67 @@
     "title": "Sports & Fitness"
   }
 ]
+// dummy json data for FoodModel 
+[
+  {
+    "title": "Margherita Pizza",
+    "description": "Classic cheese pizza with fresh tomato sauce and mozzarella.",
+    "price": 299,
+    "imageUrl": "https://example.com/images/margherita-pizza.jpg",
+    "foodTags": "pizza,veg,cheese",
+    "category": "Italian",
+    "code": "PIZZA001",
+    "isAvailable": true,
+    "resturant": "64cfa5a9e8b7c9a1f1234567",
+    "rating": 4.5,
+    "ratingCount": 120
+  },
+  {
+    "title": "Chicken Biryani",
+    "description": "Aromatic basmati rice cooked with spicy chicken and Indian herbs.",
+    "price": 349,
+    "foodTags": "biryani,spicy,non-veg",
+    "category": "Indian",
+    "code": "BIR001",
+    "isAvailable": true,
+    "resturant": "64cfa5a9e8b7c9a1f1234567",
+    "rating": 4.7,
+    "ratingCount": 200
+  },
+  {
+    "title": "Veg Burger",
+    "description": "Crispy vegetable patty served with fresh lettuce and sauces.",
+    "price": 199,
+    "foodTags": "burger,fast-food,veg",
+    "category": "Fast Food",
+    "code": "BUR001",
+    "isAvailable": true,
+    "resturant": "64cfa5a9e8b7c9a1f7654321",
+    "rating": 4.2,
+    "ratingCount": 85
+  },
+  {
+    "title": "Pasta Alfredo",
+    "description": "Creamy Alfredo pasta topped with parmesan cheese.",
+    "price": 279,
+    "foodTags": "pasta,italian,veg",
+    "category": "Italian",
+    "code": "PAS001",
+    "isAvailable": false,
+    "resturant": "64cfa5a9e8b7c9a1f7654321",
+    "rating": 4.0,
+    "ratingCount": 60
+  },
+  {
+    "title": "Chocolate Brownie",
+    "description": "Rich and fudgy chocolate brownie served warm.",
+    "price": 149,
+    "foodTags": "dessert,chocolate,sweet",
+    "category": "Dessert",
+    "code": "DES001",
+    "isAvailable": true,
+    "resturant": "64cfa5a9e8b7c9a1f9999999",
+    "rating": 4.8,
+    "ratingCount": 150
+  }
+]
